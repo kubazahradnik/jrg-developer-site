@@ -9,7 +9,7 @@ Prosta, statyczna strona dewelopera hostowana przez GitHub Pages.
 3. Po zakończeniu workflow **Deploy static site to GitHub Pages** strona będzie dostępna pod adresem:
    <https://kubazahradnik.github.io/jrg-developer-site/>
 
-Workflow publikuje wyłącznie `index.html` oraz `polityka-prywatnosci/index.html` (dostępną pod `/polityka-prywatnosci/`); pliki dokumentacji i konfiguracji nie trafiają na stronę. Każdy kolejny push do `main` uruchomi ponowne wdrożenie.
+Workflow publikuje `index.html`, `polityka-prywatnosci/` (dostępną pod `/polityka-prywatnosci/`) oraz polityki prywatności gier (`golab-nad-slaskiem/privacy/`, `zarzecze/privacy/`); pliki dokumentacji i konfiguracji nie trafiają na stronę. Każdy kolejny push do `main` uruchomi ponowne wdrożenie.
 
 ## Polityka prywatności
 
