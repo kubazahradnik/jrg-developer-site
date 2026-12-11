@@ -1,0 +1,446 @@
+<!--
+Strona polityki prywatności JeszczeRazGames.
+SZKIELET: Treść poniżej jest ZASTĘPCZA. Każdy blok oznaczony klasą "placeholder"
+i komentarzem "TREŚĆ DO UZUPEŁNIENIA" należy zastąpić docelowym tekstem polityki.
+Po wstawieniu treści: usuń baner .draft-notice, meta robots "noindex" i uzupełnij datę.
+-->
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#eeece5">
+    <!-- Usuń po wstawieniu docelowej treści polityki. -->
+    <meta name="robots" content="noindex">
+    <meta
+      name="description"
+      content="Polityka prywatności JeszczeRazGames: informacje o przetwarzaniu danych osobowych (RODO)."
+    >
+    <title>Polityka prywatności — JeszczeRazGames</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --stock: #eeece5;
+        --ink: #171615;
+        --muted: #4f4b46;
+        --pink: #df2868;
+        --yellow: #f0df38;
+        --yellow-ink: #947f00;
+        --rule: rgb(23 22 21 / 24%);
+        --page-width: 1280px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        min-width: 320px;
+        min-height: 100%;
+        background: var(--stock);
+        scroll-behavior: smooth;
+      }
+
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        min-height: 100svh;
+        margin: 0;
+        background: var(--stock);
+        color: var(--ink);
+        font-family: "Segoe UI", Arial, sans-serif;
+        font-size: 1rem;
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+
+      a {
+        color: inherit;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: rgb(223 40 104 / 20%);
+      }
+
+      a:focus-visible {
+        outline: 3px solid var(--pink);
+        outline-offset: 5px;
+      }
+
+      .skip-link {
+        position: absolute;
+        z-index: 5;
+        top: 0.75rem;
+        left: 0.75rem;
+        padding: 0.75rem 1rem;
+        transform: translateY(calc(-100% - 1rem));
+        background: var(--ink);
+        color: var(--stock);
+        font-weight: 700;
+      }
+
+      .skip-link:focus {
+        transform: translateY(0);
+      }
+
+      .page {
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        width: min(100%, var(--page-width));
+        min-height: 100vh;
+        min-height: 100svh;
+        margin-inline: auto;
+        padding-inline: clamp(1.25rem, 5vw, 4.5rem);
+      }
+
+      .site-header,
+      .site-footer {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.5rem 1.5rem;
+      }
+
+      .site-header {
+        min-height: 5.5rem;
+        border-bottom: 1px solid var(--rule);
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.8rem;
+        text-decoration: none;
+      }
+
+      .brand-stamp {
+        position: relative;
+        isolation: isolate;
+        display: grid;
+        width: 2.45rem;
+        aspect-ratio: 1;
+        place-items: center;
+        background: var(--ink);
+        color: var(--yellow);
+        font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+        font-size: 1.05rem;
+        letter-spacing: -0.07em;
+        line-height: 1;
+      }
+
+      .brand-stamp::after {
+        position: absolute;
+        z-index: -1;
+        inset: 3px -4px -3px 4px;
+        border: 1px solid var(--pink);
+        content: "";
+      }
+
+      .brand-name {
+        font-size: 0.95rem;
+        font-weight: 750;
+        letter-spacing: -0.035em;
+      }
+
+      .brand:hover .brand-name {
+        text-decoration: underline;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 5px;
+      }
+
+      .header-note {
+        color: var(--muted);
+        font-size: 0.78rem;
+        font-weight: 650;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      main {
+        padding-block: clamp(3rem, 7vh, 5.5rem);
+      }
+
+      .policy {
+        max-width: 46rem;
+      }
+
+      .policy-title {
+        position: relative;
+        isolation: isolate;
+        width: fit-content;
+        max-width: 100%;
+        margin: 0;
+        font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+        font-size: clamp(2.6rem, 6.5vw, 4.75rem);
+        font-weight: 400;
+        letter-spacing: -0.03em;
+        line-height: 0.95;
+        text-wrap: balance;
+      }
+
+      .policy-title::before,
+      .policy-title::after {
+        position: absolute;
+        z-index: -1;
+        inset: 0;
+        content: attr(data-imprint);
+        pointer-events: none;
+      }
+
+      .policy-title::before {
+        color: var(--pink);
+        transform: translate(0.06em, -0.045em);
+      }
+
+      .policy-title::after {
+        color: var(--yellow-ink);
+        transform: translate(-0.05em, 0.04em);
+      }
+
+      .policy-meta {
+        margin: 2rem 0 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .draft-notice {
+        margin: 2rem 0 0;
+        padding: 1rem 1.15rem;
+        border: 2px solid var(--ink);
+        background: var(--yellow);
+        font-weight: 650;
+      }
+
+      .policy section {
+        margin-top: 2.75rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--rule);
+      }
+
+      .policy h2 {
+        margin: 0 0 0.85rem;
+        font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+        font-size: clamp(1.45rem, 2.6vw, 1.85rem);
+        font-weight: 400;
+        letter-spacing: -0.01em;
+        line-height: 1.1;
+      }
+
+      .policy p,
+      .policy li {
+        max-width: 65ch;
+      }
+
+      .policy p {
+        margin: 0 0 0.85rem;
+      }
+
+      .policy ul {
+        margin: 0 0 0.85rem;
+        padding-left: 1.25rem;
+      }
+
+      .policy li + li {
+        margin-top: 0.35rem;
+      }
+
+      .placeholder {
+        color: var(--muted);
+        font-style: italic;
+      }
+
+      .placeholder::before {
+        margin-right: 0.4rem;
+        padding: 0.05rem 0.35rem;
+        background: var(--pink);
+        color: var(--stock);
+        font-size: 0.72rem;
+        font-style: normal;
+        font-weight: 750;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        content: "Do uzupełnienia";
+      }
+
+      .back-link {
+        display: inline-block;
+        margin-top: 3rem;
+        font-weight: 700;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 5px;
+      }
+
+      .site-footer {
+        min-height: 4.5rem;
+        padding-block: 1rem;
+        border-top: 1px solid var(--rule);
+        color: var(--muted);
+        font-size: 0.82rem;
+      }
+
+      .site-footer p {
+        margin: 0;
+      }
+
+      .footer-nav a {
+        text-decoration-thickness: 1px;
+        text-underline-offset: 4px;
+      }
+
+      .footer-nav a:hover {
+        color: var(--ink);
+      }
+
+      .footer-nav a[aria-current="page"] {
+        color: var(--ink);
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      @media (max-width: 760px) {
+        .header-note {
+          display: none;
+        }
+      }
+
+      @media (max-width: 420px) {
+        .page {
+          padding-inline: 1rem;
+        }
+
+        .site-header {
+          min-height: 4.5rem;
+        }
+
+        .brand-name {
+          font-size: 0.86rem;
+        }
+
+        main {
+          padding-block: 2.5rem;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Przejdź do treści</a>
+    <div class="page" id="top">
+      <header class="site-header">
+        <a class="brand" href="../" aria-label="JeszczeRazGames — strona główna" translate="no">
+          <span class="brand-stamp" aria-hidden="true">JR</span>
+          <span class="brand-name">JeszczeRazGames</span>
+        </a>
+        <span class="header-note">Polityka prywatności</span>
+      </header>
+
+      <main id="main-content">
+        <article class="policy" aria-labelledby="page-title">
+          <h1 class="policy-title" id="page-title" data-imprint="Polityka prywatności">Polityka prywatności</h1>
+
+          <!-- TREŚĆ DO UZUPEŁNIENIA: data wejścia w życie / ostatniej aktualizacji -->
+          <p class="policy-meta">Ostatnia aktualizacja: <span class="placeholder">[data]</span></p>
+
+          <!-- Usuń ten baner po wstawieniu docelowej treści polityki. -->
+          <p class="draft-notice" role="note">
+            Wersja robocza: treść tej polityki prywatności jest w przygotowaniu i zostanie wkrótce uzupełniona.
+          </p>
+
+          <section aria-labelledby="s-administrator">
+            <h2 id="s-administrator">1. Administrator danych osobowych</h2>
+            <!-- TREŚĆ DO UZUPEŁNIENIA -->
+            <p class="placeholder">Kto jest administratorem danych (imię i nazwisko lub nazwa, adres, dane kontaktowe).</p>
+          </section>
+
+          <section aria-labelledby="s-zakres">
+            <h2 id="s-zakres">2. Jakie dane zbieramy</h2>
+            <!-- TREŚĆ DO UZUPEŁNIENIA -->
+            <p class="placeholder">Rodzaje danych zbieranych przez aplikacje i stronę (np. dane urządzenia, identyfikatory, dane o użyciu) albo informacja, że dane nie są zbierane.</p>
+          </section>
+
+          <section aria-labelledby="s-cele">
+            <h2 id="s-cele">3. Cele i podstawy prawne przetwarzania</h2>
+            <!-- TREŚĆ DO UZUPEŁNIENIA -->
+            <p class="placeholder">W jakich celach dane są przetwarzane i na jakiej podstawie z art. 6 RODO.</p>
+          </section>
+
+          <section aria-labelledby="s-okres">
+            <h2 id="s-okres">4. Okres przechowywania danych</h2>
+            <!-- TREŚĆ DO UZUPEŁNIENIA -->
+            <p class="placeholder">Jak długo dane są przechowywane lub według jakich kryteriów ten okres jest ustalany.</p>
+          </section>
+
+          <section aria-labelledby="s-odbiorcy">
+            <h2 id="s-odbiorcy">5. Odbiorcy danych i usługi zewnętrzne</h2>
+            <!-- TREŚĆ DO UZUPEŁNIENIA -->
+            <p class="placeholder">Komu dane mogą być przekazywane (np. dostawcy usług, Google Play, narzędzia analityczne lub reklamowe).</p>
+          </section>
+
+          <section aria-labelledby="s-eog">
+            <h2 id="s-eog">6. Przekazywanie danych poza EOG</h2>
+            <!-- TREŚĆ DO UZUPEŁNIENIA -->
+            <p class="placeholder">Czy dane trafiają poza Europejski Obszar Gospodarczy i na jakiej podstawie.</p>
+          </section>
+
+          <section aria-labelledby="s-prawa">
+            <h2 id="s-prawa">7. Twoje prawa</h2>
+            <!-- TREŚĆ DO UZUPEŁNIENIA -->
+            <p class="placeholder">Prawa osoby, której dane dotyczą, i sposób ich realizacji:</p>
+            <ul>
+              <li class="placeholder">prawo dostępu do danych,</li>
+              <li class="placeholder">prawo do sprostowania i usunięcia danych,</li>
+              <li class="placeholder">prawo do ograniczenia przetwarzania i przenoszenia danych,</li>
+              <li class="placeholder">prawo sprzeciwu i cofnięcia zgody.</li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="s-skarga">
+            <h2 id="s-skarga">8. Prawo wniesienia skargi</h2>
+            <!-- TREŚĆ DO UZUPEŁNIENIA -->
+            <p class="placeholder">Informacja o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych.</p>
+          </section>
+
+          <section aria-labelledby="s-dzieci">
+            <h2 id="s-dzieci">9. Dzieci</h2>
+            <!-- TREŚĆ DO UZUPEŁNIENIA -->
+            <p class="placeholder">Zasady dotyczące danych dzieci i odbiorców poniżej określonego wieku.</p>
+          </section>
+
+          <section aria-labelledby="s-cookies">
+            <h2 id="s-cookies">10. Pliki cookies</h2>
+            <!-- TREŚĆ DO UZUPEŁNIENIA -->
+            <p class="placeholder">Czy strona lub aplikacje używają plików cookies albo podobnych technologii.</p>
+          </section>
+
+          <section aria-labelledby="s-zmiany">
+            <h2 id="s-zmiany">11. Zmiany polityki prywatności</h2>
+            <!-- TREŚĆ DO UZUPEŁNIENIA -->
+            <p class="placeholder">Jak i kiedy użytkownicy są informowani o zmianach tej polityki.</p>
+          </section>
+
+          <section aria-labelledby="s-kontakt">
+            <h2 id="s-kontakt">12. Kontakt</h2>
+            <!-- TREŚĆ DO UZUPEŁNIENIA -->
+            <p class="placeholder">Adres e-mail lub inny sposób kontaktu w sprawach ochrony danych.</p>
+          </section>
+
+          <a class="back-link" href="../">← Wróć na stronę główną</a>
+        </article>
+      </main>
+
+      <footer class="site-footer">
+        <p>© JeszczeRazGames</p>
+        <nav class="footer-nav" aria-label="Stopka">
+          <a href="./" aria-current="page">Polityka prywatności</a>
+        </nav>
+      </footer>
+    </div>
+  </body>
+</html>

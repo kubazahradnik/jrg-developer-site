@@ -345,6 +345,15 @@ FORM: One-screen silkscreen colophon, ranked fourth in the grounded direction li
         margin: 0;
       }
 
+      .footer-nav a {
+        text-decoration-thickness: 1px;
+        text-underline-offset: 4px;
+      }
+
+      .footer-nav a:hover {
+        color: var(--ink);
+      }
+
       @media (max-width: 760px) {
         .header-note {
           display: none;
@@ -484,6 +493,9 @@ FORM: One-screen silkscreen colophon, ranked fourth in the grounded direction li
 
       <footer class="site-footer">
         <p>© JeszczeRazGames</p>
+        <nav class="footer-nav" aria-label="Stopka">
+          <a href="polityka-prywatnosci/">Polityka prywatności</a>
+        </nav>
       </footer>
     </div>
   </body>

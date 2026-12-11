@@ -26,7 +26,10 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Prepare site files
-        run: mkdir -p _site && cp index.html _site/index.html
+        run: |
+          mkdir -p _site/polityka-prywatnosci
+          cp index.html _site/index.html
+          cp polityka-prywatnosci/index.html _site/polityka-prywatnosci/index.html
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
