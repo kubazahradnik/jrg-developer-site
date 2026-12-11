@@ -27,4 +27,5 @@ Provide a public website for the Google Play developer account using the name Je
 ## Evidence on Hand
 
 - The GitHub profile link for kubazahradnik is available.
-- No application details, contact address, or privacy policy were provided.
+- No application details or contact address were provided.
+- A privacy policy page exists at `/polityka-prywatnosci/` with placeholder structure only; its final text will be supplied by the owner and must not be invented.

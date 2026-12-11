@@ -26,7 +26,10 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Prepare site files
-        run: mkdir -p _site && cp index.html _site/index.html && cp -r golab-nad-slaskiem zarzecze _site/
+        run: |
+          mkdir -p _site
+          cp index.html _site/index.html
+          cp -r polityka-prywatnosci golab-nad-slaskiem zarzecze _site/
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:

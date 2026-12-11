@@ -23,7 +23,8 @@ Use flat color, halftone dots, crop marks, and slightly misregistered plate edge
 
 ## Layout and interaction
 
-- Keep the page to one clear identity statement and one GitHub action; do not add invented app, contact, or privacy content.
+- Keep the home page to one clear identity statement and one GitHub action; do not add invented app, contact, or privacy content.
+- The footer carries one quiet text link to the privacy policy page. That page reuses the header, footer, stock and ink, uses an overprinted Impact title and a single readable text column, and shows its placeholder sections with a pink “Do uzupełnienia” tag until the real policy text is provided.
 - Use a compact identity stamp, a large wordmark, and an abstract overprinted JRG plate. The plate is decorative and hidden from assistive technology.
 - On narrow screens, stack the wordmark and action before the print artwork; do not force horizontal scrolling.
 - Keep keyboard focus visible. The GitHub link is a native anchor and remains in the same tab.
