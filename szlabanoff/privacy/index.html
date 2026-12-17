@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#eeece5">
+    <meta name="description" content="Polityka prywatności aplikacji „SzlabanOFF” (JeszczeRazGames). Privacy Policy.">
+    <title>Polityka prywatności – SzlabanOFF | JeszczeRazGames</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --stock: #eeece5;
+        --ink: #171615;
+        --muted: #4f4b46;
+        --pink: #df2868;
+        --rule: rgb(23 22 21 / 24%);
+      }
+      *, *::before, *::after { box-sizing: border-box; }
+      html { background: var(--stock); }
+      body {
+        margin: 0;
+        background: var(--stock);
+        color: var(--ink);
+        font-family: "Segoe UI", Arial, sans-serif;
+        font-size: 1rem;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      main {
+        width: min(100%, 46rem);
+        margin-inline: auto;
+        padding: clamp(1.5rem, 5vw, 3.5rem) clamp(1.25rem, 5vw, 2rem) 4rem;
+      }
+      a { color: inherit; text-decoration-color: var(--pink); text-underline-offset: 0.18em; }
+      a:focus-visible { outline: 3px solid var(--pink); outline-offset: 4px; }
+      .lang-switch { margin: 0 0 2rem; font-size: 0.95rem; color: var(--muted); }
+      h1, h2 {
+        font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+        font-weight: 400;
+        line-height: 1.1;
+        letter-spacing: 0.01em;
+      }
+      h1 { margin: 0 0 1rem; font-size: clamp(2rem, 6vw, 3rem); }
+      h2 { margin: 2.25rem 0 0.5rem; font-size: 1.5rem; }
+      .meta { margin: 0 0 1.5rem; color: var(--muted); }
+      ul { padding-left: 1.25rem; }
+      li { margin-bottom: 0.4rem; }
+      code { font-size: 0.95em; }
+      hr { margin: 4rem 0 3rem; border: 0; border-top: 1px solid var(--rule); }
+      footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="lang-switch"><a href="#pl" hreflang="pl">Polski</a> · <a href="#en" hreflang="en">English</a></p>
+
+      <article id="pl" lang="pl">
+        <h1>Polityka prywatności – „SzlabanOFF”</h1>
+        <p class="meta">
+          Obowiązuje od: 16 grudnia 2026 r.<br>
+          <strong>Wydawca (administrator):</strong> JeszczeRazGames<br>
+          <strong>Kontakt:</strong> <a href="mailto:jeszczerazgames@gmail.com">jeszczerazgames@gmail.com</a>
+        </p>
+        <p>Ta polityka dotyczy aplikacji „SzlabanOFF” na Androida (identyfikator <code>pl.omijacz.app</code>), udostępnianej w Sklepie Google Play. Aplikacja wyznacza trasę samochodową omijającą przejazdy kolejowe i przekazuje ją do Google Maps.</p>
+
+        <h2>W skrócie</h2>
+        <p><strong>Nie mamy własnego serwera i nie dostajemy Twoich tras ani lokalizacji.</strong> Trasę objazdu aplikacja liczy w całości w Twoim telefonie, na danych OpenStreetMap zapisanych w urządzeniu. Nie ma kont ani logowania, własnej analityki ani wysyłania raportów o błędach. Z internetem łączy się tylko po to, żeby rozwinąć link z Google Maps, pokazać mapę i podpowiadać adresy, wyświetlić reklamy w wersji darmowej oraz obsłużyć zakup wersji Pro – te usługi dostarczają firmy zewnętrzne opisane niżej.</p>
+
+        <h2>Lokalizacja</h2>
+        <p>Gdy w polu „Skąd” zostawisz „Twoja lokalizacja”, aplikacja za Twoją zgodą (uprawnienie lokalizacji Androida) odczytuje bieżące położenie przez usługi lokalizacyjne Google Play. Używa go wyłącznie w telefonie: jako punktu startu do policzenia trasy. Otwierając trasę w Google Maps, nie przekazujemy wtedy punktu startu – Google Maps samo ustala Twoje położenie.</p>
+        <p>W wersji darmowej aplikacja sprawdza też ostatnią znaną prędkość z GPS, żeby <strong>nie pokazywać reklam w czasie jazdy</strong>. Prędkość nie jest zapisywana ani nigdzie wysyłana.</p>
+        <p>Zgoda na lokalizację jest dobrowolna – zamiast niej możesz wpisać adres startu. Możesz ją w każdej chwili cofnąć w ustawieniach Androida.</p>
+
+        <h2>Trasy, adresy i linki</h2>
+        <ul>
+          <li><strong>Udostępniony link z Google Maps.</strong> Krótki link (np. <code>maps.app.goo.gl/…</code>) aplikacja rozwija, wysyłając zapytanie do serwerów Google; Google otrzymuje wtedy ten link oraz – jak przy każdym połączeniu – Twój adres IP. Z rozwiniętego linku odczytujemy punkty trasy.</li>
+          <li><strong>Podpowiedzi adresów i nazwy miejsc.</strong> Do wyszukiwania adresów, podpisywania punktów trasy i nazw ulic przy przejazdach aplikacja używa wbudowanej w Androida usługi geokodowania. Wpisany tekst albo współrzędne trafiają do dostawcy tej usługi (na większości telefonów jest nim Google).</li>
+          <li><strong>Mapa w tle.</strong> Obrazy mapy pobieramy z serwisu <a href="https://openfreemap.org">OpenFreeMap</a> (dane © współtwórcy OpenStreetMap). Serwer mapy widzi Twój adres IP i fragment mapy, który oglądasz.</li>
+          <li><strong>„Jedź w Google Maps”.</strong> Po stuknięciu przycisku przekazujemy do aplikacji lub strony Google Maps cel, punkty pośrednie objazdu i – jeśli nie używasz bieżącej lokalizacji – punkt startu. Dalej nawigację obsługuje Google na swoich zasadach.</li>
+          <li><strong>Schowek.</strong> Aplikacja czyta schowek tylko wtedy, gdy sam stukniesz „Wklej link z Google Maps”.</li>
+        </ul>
+        <p>Sama trasa, przejazdy na niej i warianty objazdu są liczone w telefonie i nie są nigdzie wysyłane.</p>
+
+        <h2>Dane zapisane w telefonie</h2>
+        <ul>
+          <li>ustawienia (np. omijanie tramwajów, limit objazdu, lista przejazdów „Zostaw”, „Od razu nawigacja”), informacja o wersji Pro i licznik obliczeń (potrzebny, by reklama pełnoekranowa pojawiała się co trzecie liczenie),</li>
+          <li>paczka danych: mapa dróg do liczenia tras i baza przejazdów kolejowych z OpenStreetMap,</li>
+          <li>ostatnio wpisane adresy – tylko po to, by przywrócić ekran po zamknięciu aplikacji przez system,</li>
+          <li>dziennik diagnostyczny (ok. 400 ostatnich wpisów, najwyżej ok. 0,5 MB): wersja aplikacji, model telefonu, czasy liczenia, błędy. <strong>Współrzędne są w nim zaokrąglane do ok. 1 km, a adresy e-mail i szczegóły linków usuwane.</strong></li>
+        </ul>
+        <p>Wszystko leży w prywatnej pamięci aplikacji, do której inne aplikacje nie mają dostępu. Kopia zapasowa Androida jest dla tej aplikacji wyłączona. Dane usuniesz, odinstalowując aplikację albo czyszcząc jej dane w ustawieniach Androida.</p>
+
+        <h2>Reklamy (wersja darmowa)</h2>
+        <p>W wersji darmowej wyświetlamy baner i co trzecie liczenie trasy reklamę pełnoekranową (nigdy w czasie jazdy). Reklamy dostarcza <strong>Google AdMob</strong> (Google Ireland Limited), który przetwarza dane jako osobny administrator. Aby wyświetlić reklamę, zmierzyć jej skuteczność i zapobiegać oszustwom, biblioteka AdMob może zbierać:</p>
+        <ul>
+          <li>identyfikator reklamowy urządzenia (Android Advertising ID) i identyfikator zestawu aplikacji, a na nowszych wersjach Androida także dane interfejsów Privacy Sandbox (np. tematy reklam, atrybucja),</li>
+          <li>adres IP, a na jego podstawie przybliżoną lokalizację (kraj, region),</li>
+          <li>informacje o urządzeniu i aplikacji: model, system, język, wersję aplikacji,</li>
+          <li>interakcje z reklamami (wyświetlenia, kliknięcia) oraz dane diagnostyczne biblioteki.</li>
+        </ul>
+        <p>Jeśli jesteś w Europejskim Obszarze Gospodarczym, Wielkiej Brytanii lub Szwajcarii, przy pierwszym uruchomieniu aplikacja pokaże formularz zgody. Reklamy spersonalizowane wyświetlimy tylko za Twoją zgodą (art. 6 ust. 1 lit. a RODO); bez niej Google pokaże reklamy niespersonalizowane, do których nadal używa danych do pomiaru i ochrony przed nadużyciami. Zgodę zmienisz w aplikacji (Ustawienia → „Zmień zgody reklamowe”), a identyfikator reklamowy zresetujesz lub usuniesz w ustawieniach Androida (Google → Reklamy). Google może przekazywać dane poza EOG na podstawie mechanizmów przewidzianych w RODO. Więcej: <a href="https://policies.google.com/technologies/partner-sites">Jak Google wykorzystuje informacje z aplikacji partnerów</a>.</p>
+        <p>Wydawca nie otrzymuje od Google danych pozwalających Cię zidentyfikować, a jedynie zbiorcze statystyki wyświetleń i przychodów. <strong>Wersja Pro nie wyświetla reklam.</strong></p>
+
+        <h2>Wersja Pro i płatności</h2>
+        <p>Wersję Pro kupujesz jednorazowo przez Google Play. Płatność obsługuje Google; aplikacja otrzymuje od Google Play tylko potwierdzenie zakupu (identyfikator zamówienia i podpis), które sprawdza w telefonie i zapamiętuje jako „Pro aktywne”. Nie mamy dostępu do Twoich danych płatniczych.</p>
+
+        <h2>Zgłoszenia i kontakt e-mail</h2>
+        <p>Ekran „Zgłoś problem lub pomysł” przygotowuje wiadomość, którą <strong>sam wysyłasz</strong> swoją aplikacją pocztową. Zawiera Twój opis, wersję aplikacji i Androida, model telefonu, datę paczki danych oraz – tylko jeśli zaznaczysz „Dołącz logi diagnostyczne” – dziennik opisany wyżej. Przed wysłaniem możesz zobaczyć całą treść („Pokaż, co zostanie wysłane”). Twój adres e-mail i treść wiadomości wykorzystamy tylko po to, żeby odpowiedzieć lub poprawić aplikację (podstawa: prawnie uzasadniony interes, art. 6 ust. 1 lit. f RODO). Nie przekazujemy ich nikomu i usuwamy, gdy sprawa jest zamknięta, chyba że prawo wymaga ich przechowania dłużej.</p>
+        <p>Błędy w danych o przejazdach możesz też zgłosić bezpośrednio w OpenStreetMap (przycisk otwiera stronę openstreetmap.org w przeglądarce) – wtedy obowiązują zasady OpenStreetMap Foundation.</p>
+
+        <h2>Czego aplikacja nie zbiera</h2>
+        <p>Aplikacja nie zbiera imienia, numeru telefonu, kontaktów, zdjęć, plików, nagrań, historii przeglądania ani informacji o innych aplikacjach. Nie śledzi Cię w tle – lokalizację odczytuje tylko wtedy, gdy liczysz trasę z „Twojej lokalizacji”. Nie tworzy historii Twoich przejazdów.</p>
+
+        <h2>Google Play i usługi Google</h2>
+        <p>Aplikację pobierasz przez Sklep Google Play. Konto Google, pobranie, płatności, usługi lokalizacyjne Google Play i reklamy AdMob obsługuje Google jako osobny administrator danych, na zasadach z <a href="https://policies.google.com/privacy">Polityki prywatności Google</a>. Jeśli w ustawieniach Androida zgodzisz się na udostępnianie danych diagnostycznych, Google może przekazać wydawcy zbiorcze raporty o awariach i wydajności (Android vitals) – służą one wyłącznie do naprawiania błędów.</p>
+
+        <h2>Dzieci</h2>
+        <p>Aplikacja jest przeznaczona dla kierowców i nie jest skierowana do dzieci poniżej 13 lat; nie zbiera świadomie ich danych.</p>
+
+        <h2>Twoje prawa</h2>
+        <p>Na podstawie RODO masz prawo do dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia oraz do sprzeciwu. Ponieważ aplikacja nie przekazuje nam żadnych danych, wobec wydawcy prawa te dotyczą w praktyce tylko korespondencji e-mail; w sprawie danych reklamowych, lokalizacyjnych Google i płatności możesz zwrócić się bezpośrednio do Google. Masz też prawo złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (<a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
+
+        <h2>Zmiany polityki</h2>
+        <p>Jeśli nowa wersja aplikacji zmieni sposób postępowania z danymi (na przykład pojawi się pobieranie paczki danych z naszego serwera albo przekazywanie trasy do innej nawigacji), zaktualizujemy tę stronę przed jej wydaniem i zmienimy datę na górze. Aktualna wersja jest zawsze pod tym adresem.</p>
+
+        <h2>Kontakt</h2>
+        <p>W sprawach prywatności pisz na: <a href="mailto:jeszczerazgames@gmail.com">jeszczerazgames@gmail.com</a></p>
+      </article>
+
+      <hr>
+
+      <article id="en" lang="en">
+        <h1>Privacy Policy – “SzlabanOFF”</h1>
+        <p class="meta">
+          Effective: 16 December 2026<br>
+          <strong>Publisher (controller):</strong> JeszczeRazGames<br>
+          <strong>Contact:</strong> <a href="mailto:jeszczerazgames@gmail.com">jeszczerazgames@gmail.com</a>
+        </p>
+        <p>This policy covers the Android app “SzlabanOFF” (<code>pl.omijacz.app</code>), available on Google Play. The app plans a car route that avoids railway level crossings and hands it over to Google Maps.</p>
+        <ul>
+          <li><strong>In short:</strong> we have no server of our own and never receive your routes or location. The detour is computed entirely on your phone from OpenStreetMap data stored on the device. No accounts, no own analytics, no crash reporting. The app goes online only to expand a Google Maps link, show the map and address suggestions, show ads in the free version and handle the Pro purchase – these services are provided by the third parties listed below.</li>
+          <li><strong>Location:</strong> when “Skąd” (from) is set to your location, the app reads your current position through Google Play location services, with your permission, and uses it only on the phone as the route start. When opening Google Maps it then omits the start point, so Google Maps determines your position itself. In the free version the app also checks the last known GPS speed so that <strong>no ads are shown while driving</strong>; the speed is neither stored nor sent anywhere. Location permission is optional – you can type a start address instead – and can be revoked in Android settings at any time.</li>
+          <li><strong>Routes, addresses and links:</strong> a shared short link (e.g. <code>maps.app.goo.gl/…</code>) is expanded by a request to Google’s servers, which receive the link and your IP address. Address suggestions, point labels and street names at crossings use Android’s built-in geocoding service, which receives the typed text or coordinates (on most phones the provider is Google). Map images come from <a href="https://openfreemap.org">OpenFreeMap</a> (data © OpenStreetMap contributors), which sees your IP address and the map area you view. “Jedź w Google Maps” passes the destination, the detour waypoints and – unless you use your current location – the start point to the Google Maps app or website. The clipboard is read only when you tap “Wklej link z Google Maps”. The route itself, the crossings on it and the detour variants are computed on the phone and never sent anywhere.</li>
+          <li><strong>Data stored on your device:</strong> settings (e.g. tram avoidance, detour limit, the “Zostaw” keep list, start-navigation option), Pro status and a computation counter (so the full-screen ad appears every third computation); the data pack (road map for routing and the OpenStreetMap level-crossing database); recently entered addresses, only to restore the screen if the system closes the app; a diagnostic log (about the last 400 entries, at most about 0.5 MB: app version, phone model, timings, errors) in which <strong>coordinates are rounded to about 1 km and e-mail addresses and link details are removed</strong>. Everything stays in the app’s private storage; Android backup is disabled for this app. Uninstall the app or clear its data in Android settings to delete it.</li>
+          <li><strong>Ads (free version):</strong> a banner and, every third route computation, a full-screen ad (never while driving), provided by <strong>Google AdMob</strong> (Google Ireland Limited) acting as a separate controller. To serve and measure ads and prevent fraud, the AdMob SDK may collect your advertising ID and app set ID (and on newer Android versions Privacy Sandbox data such as ad topics and attribution), IP address and approximate location derived from it, device and app information (model, OS, language, app version), ad interactions and SDK diagnostics. In the EEA, UK and Switzerland the app shows a consent form on first launch; personalised ads are shown only with your consent (Art. 6(1)(a) GDPR), otherwise Google serves non-personalised ads and still uses data for measurement and fraud prevention. Change consent in the app (Settings → “Zmień zgody reklamowe”) and reset or delete the advertising ID in Android settings (Google → Ads). Google may transfer data outside the EEA under GDPR safeguards. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from partner apps</a>. The publisher receives only aggregated ad statistics and revenue. <strong>The Pro version shows no ads.</strong></li>
+          <li><strong>Pro and payments:</strong> Pro is a one-time purchase via Google Play. Google handles the payment; the app only receives the purchase confirmation (order ID and signature), verifies it on the phone and stores “Pro active”. We never see your payment details.</li>
+          <li><strong>Feedback and e-mail:</strong> the “Zgłoś problem lub pomysł” screen prepares a message that <strong>you send yourself</strong> with your e-mail app. It contains your description, app and Android version, phone model, data pack date and – only if you tick “attach diagnostic logs” – the log described above; you can preview the full text before sending. We use your address and message only to reply or improve the app (legitimate interest, Art. 6(1)(f) GDPR) and delete them once the matter is closed, unless the law requires longer retention. Data errors can also be reported directly on OpenStreetMap (opens openstreetmap.org in your browser; OpenStreetMap Foundation rules apply).</li>
+          <li><strong>Not collected:</strong> name, phone number, contacts, photos, files, recordings, browsing history or information about other apps. No background tracking – location is read only when you compute a route from your location. No history of your trips is kept.</li>
+          <li><strong>Google Play and Google services:</strong> your Google account, the download, payments, Google Play location services and AdMob ads are handled by Google as a separate controller under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. If you allow diagnostics sharing in Android settings, Google may give the publisher aggregated crash and performance reports (Android vitals), used only to fix bugs.</li>
+          <li><strong>Children:</strong> the app is meant for drivers and is not directed at children under 13; it does not knowingly collect their data.</li>
+          <li><strong>Your rights:</strong> under the GDPR you may request access, rectification, erasure, restriction, portability or object to processing; towards the publisher this in practice applies only to e-mail correspondence; for advertising, Google location and payment data contact Google directly. You may also lodge a complaint with the Polish data protection authority (UODO, <a href="https://uodo.gov.pl">uodo.gov.pl</a>) or your local authority.</li>
+          <li><strong>Changes:</strong> if a new version changes how data is handled (for example downloading the data pack from our server or handing routes to another navigation app), this page is updated before release and the date above changes.</li>
+          <li><strong>Contact:</strong> <a href="mailto:jeszczerazgames@gmail.com">jeszczerazgames@gmail.com</a></li>
+        </ul>
+      </article>
+
+      <footer><a href="../../">JeszczeRazGames</a></footer>
+    </main>
+  </body>
+</html>

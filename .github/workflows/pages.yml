@@ -29,7 +29,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html _site/index.html
-          cp -r polityka-prywatnosci golab-nad-slaskiem zarzecze _site/
+          cp -r polityka-prywatnosci golab-nad-slaskiem zarzecze szlabanoff _site/
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
